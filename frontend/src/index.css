@@ -1,0 +1,196 @@
+@import "tailwindcss";
+
+:root {
+  --bp-primary: #17365D;
+  --bp-secondary: #315B85;
+  --bp-bg: #F5F6F8;
+  --bp-surface: #FFFFFF;
+  --bp-text: #252B33;
+  --bp-text-muted: #667085;
+  --bp-success: #218653;
+  --bp-warning: #D99A24;
+  --bp-error: #D64545;
+  --bp-border: #E1E5EA;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: 'Inter', 'Noto Sans', Arial, sans-serif;
+    background-color: var(--bp-bg);
+    color: var(--bp-text);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+  }
+}
+
+/* Multilingual document preview font stack */
+.doc-script-text {
+  font-family: 'Noto Sans', 'Noto Sans Bengali', 'Noto Sans Devanagari', 'Noto Sans Arabic', 'Nirmala UI', Arial, sans-serif;
+  line-height: 1.75;
+}
+
+/* Official government form/button helpers */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  background-color: #17365D;
+  color: #FFFFFF;
+  border: 1px solid #17365D;
+  border-radius: 6px;
+  padding: 0.5rem 0.95rem;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.12s ease;
+}
+.btn-primary:hover:not(:disabled) {
+  background-color: #122a49;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  background-color: #FFFFFF;
+  color: #17365D;
+  border: 1px solid #CBD2D9;
+  border-radius: 6px;
+  padding: 0.45rem 0.9rem;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.12s ease;
+}
+.btn-secondary:hover:not(:disabled) {
+  background-color: #F5F6F8;
+}
+
+.btn-success {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  background-color: #218653;
+  color: #FFFFFF;
+  border: 1px solid #218653;
+  border-radius: 6px;
+  padding: 0.45rem 0.9rem;
+  font-size: 14px;
+  font-weight: 500;
+}
+.btn-success:hover:not(:disabled) {
+  background-color: #196b42;
+}
+
+.btn-danger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  background-color: #FFFFFF;
+  color: #D64545;
+  border: 1px solid #D64545;
+  border-radius: 6px;
+  padding: 0.45rem 0.9rem;
+  font-size: 14px;
+  font-weight: 500;
+}
+.btn-danger:hover:not(:disabled) {
+  background-color: #fef2f2;
+}
+
+.gov-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E1E5EA;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+}
+
+.gov-input {
+  width: 100%;
+  background-color: #FFFFFF;
+  border: 1px solid #CBD2D9;
+  border-radius: 5px;
+  padding: 0.45rem 0.7rem;
+  font-size: 14px;
+  color: #252B33;
+}
+.gov-input:focus {
+  outline: none;
+  border-color: #315B85;
+  box-shadow: 0 0 0 2px rgba(49, 91, 133, 0.14);
+}
+
+.gov-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+.gov-table thead th {
+  background-color: #F5F6F8;
+  color: #17365D;
+  font-weight: 600;
+  text-align: left;
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid #E1E5EA;
+  white-space: nowrap;
+}
+.gov-table tbody td {
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid #E1E5EA;
+  vertical-align: top;
+}
+.gov-table tbody tr:hover {
+  background-color: #F9FAFB;
+}
+
+/* Error highlight colors per spec */
+.err-hl-spelling {
+  background-color: #FEE2E2;
+  border-bottom: 2px solid #D64545;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+.err-hl-grammar,
+.err-hl-sentence {
+  background-color: #FFEDD5;
+  border-bottom: 2px solid #EA580C;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+.err-hl-punctuation,
+.err-hl-capitalization {
+  background-color: #FEF9C3;
+  border-bottom: 2px solid #D99A24;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+.err-hl-usage,
+.err-hl-repetition,
+.err-hl-script {
+  background-color: #DBEAFE;
+  border-bottom: 2px solid #315B85;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+.err-hl-resolved {
+  background-color: #DCFCE7;
+  border-bottom: 2px solid #218653;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+.err-hl-rejected {
+  background-color: transparent;
+  border-bottom: 1px dashed #98A2B3;
+}

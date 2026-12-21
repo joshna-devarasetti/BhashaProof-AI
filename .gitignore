@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+backend/.env
+*.local
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local SQLite database & stored uploaded documents
+data/
+storage/
+backend/data/*.db
+backend/data/*.db-wal
+backend/data/*.db-shm
+backend/storage/originals/*
+backend/storage/extracted/*
+backend/storage/assets/*
+backend/storage/corrected/*
+backend/storage/translated/*
+backend/storage/reports/*
+backend/storage/versions/*
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
