@@ -10,8 +10,8 @@ __pycache__/
 .pytest_cache/
 
 # Local SQLite database & stored uploaded documents
-data/
-storage/
+/data/
+/storage/
 backend/data/*.db
 backend/data/*.db-wal
 backend/data/*.db-shm
@@ -30,3 +30,6 @@ frontend/dist/
 # OS
 .DS_Store
 Thumbs.db
+
+# Stray nested clone folder
+/BhashaProof-AI/
